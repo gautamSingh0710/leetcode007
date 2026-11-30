@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/gautamSingh0710/leetcode007/tree/master/1512-number-of-good-pairs) |
 | [1572-matrix-diagonal-sum](https://github.com/gautamSingh0710/leetcode007/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/gautamSingh0710/leetcode007/tree/master/1672-richest-customer-wealth) |
+| [1732-find-the-highest-altitude](https://github.com/gautamSingh0710/leetcode007/tree/master/1732-find-the-highest-altitude) |
 | [1920-build-array-from-permutation](https://github.com/gautamSingh0710/leetcode007/tree/master/1920-build-array-from-permutation) |
 | [2029-stone-game-ix](https://github.com/gautamSingh0710/leetcode007/tree/master/2029-stone-game-ix) |
 | [2270-number-of-ways-to-split-array](https://github.com/gautamSingh0710/leetcode007/tree/master/2270-number-of-ways-to-split-array) |
@@ -432,5 +433,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [1732-find-the-highest-altitude](https://github.com/gautamSingh0710/leetcode007/tree/master/1732-find-the-highest-altitude) |
 | [2270-number-of-ways-to-split-array](https://github.com/gautamSingh0710/leetcode007/tree/master/2270-number-of-ways-to-split-array) |
 <!---LeetCode Topics End-->
