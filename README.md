@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/gautamSingh0710/leetcode007/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/gautamSingh0710/leetcode007/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/gautamSingh0710/leetcode007/tree/master/0215-kth-largest-element-in-an-array) |
+| [0219-contains-duplicate-ii](https://github.com/gautamSingh0710/leetcode007/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/gautamSingh0710/leetcode007/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/gautamSingh0710/leetcode007/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/gautamSingh0710/leetcode007/tree/master/0414-third-maximum-number) |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/gautamSingh0710/leetcode007/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/gautamSingh0710/leetcode007/tree/master/0202-happy-number) |
 | [0208-implement-trie-prefix-tree](https://github.com/gautamSingh0710/leetcode007/tree/master/0208-implement-trie-prefix-tree) |
+| [0219-contains-duplicate-ii](https://github.com/gautamSingh0710/leetcode007/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/gautamSingh0710/leetcode007/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/gautamSingh0710/leetcode007/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/gautamSingh0710/leetcode007/tree/master/0349-intersection-of-two-arrays) |
@@ -452,4 +454,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1732-find-the-highest-altitude](https://github.com/gautamSingh0710/leetcode007/tree/master/1732-find-the-highest-altitude) |
 | [2270-number-of-ways-to-split-array](https://github.com/gautamSingh0710/leetcode007/tree/master/2270-number-of-ways-to-split-array) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/gautamSingh0710/leetcode007/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
