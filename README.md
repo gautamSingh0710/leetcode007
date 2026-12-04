@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/gautamSingh0710/leetcode007/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/gautamSingh0710/leetcode007/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/gautamSingh0710/leetcode007/tree/master/0022-generate-parentheses) |
+| [0125-valid-palindrome](https://github.com/gautamSingh0710/leetcode007/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/gautamSingh0710/leetcode007/tree/master/0131-palindrome-partitioning) |
 | [0208-implement-trie-prefix-tree](https://github.com/gautamSingh0710/leetcode007/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/gautamSingh0710/leetcode007/tree/master/0242-valid-anagram) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/gautamSingh0710/leetcode007/tree/master/0042-trapping-rain-water) |
 | [0086-partition-list](https://github.com/gautamSingh0710/leetcode007/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/gautamSingh0710/leetcode007/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/gautamSingh0710/leetcode007/tree/master/0125-valid-palindrome) |
 | [0142-linked-list-cycle-ii](https://github.com/gautamSingh0710/leetcode007/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/gautamSingh0710/leetcode007/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/gautamSingh0710/leetcode007/tree/master/0148-sort-list) |
