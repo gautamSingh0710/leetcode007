@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/gautamSingh0710/leetcode007/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/gautamSingh0710/leetcode007/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/gautamSingh0710/leetcode007/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/gautamSingh0710/leetcode007/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/gautamSingh0710/leetcode007/tree/master/0056-merge-intervals) |
 | [0078-subsets](https://github.com/gautamSingh0710/leetcode007/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/gautamSingh0710/leetcode007/tree/master/0088-merge-sorted-array) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/gautamSingh0710/leetcode007/tree/master/0023-merge-k-sorted-lists) |
+| [0053-maximum-subarray](https://github.com/gautamSingh0710/leetcode007/tree/master/0053-maximum-subarray) |
 | [0148-sort-list](https://github.com/gautamSingh0710/leetcode007/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/gautamSingh0710/leetcode007/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/gautamSingh0710/leetcode007/tree/master/0215-kth-largest-element-in-an-array) |
@@ -258,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/gautamSingh0710/leetcode007/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/gautamSingh0710/leetcode007/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/gautamSingh0710/leetcode007/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/gautamSingh0710/leetcode007/tree/master/0070-climbing-stairs) |
 | [0131-palindrome-partitioning](https://github.com/gautamSingh0710/leetcode007/tree/master/0131-palindrome-partitioning) |
 | [0486-predict-the-winner](https://github.com/gautamSingh0710/leetcode007/tree/master/0486-predict-the-winner) |
